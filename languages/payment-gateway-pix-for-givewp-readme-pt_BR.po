@@ -164,8 +164,33 @@ msgstr "Correção: formatação do valor da doação em navegadores configurado
 
 #. Found in changelog header.
 #, gp-priority: low
-msgid "2.2.6 - 08/07/2026"
-msgstr "2.2.6 - 08/07/2026"
+msgid "2.2.8 - 27/11/2026"
+msgstr "2.2.8 - 27/11/2026"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: Settings tab with Environment and Enable Logs options for all gateways."
+msgstr "Novo: aba de configuracoes com as opcoes Environment e Enable Logs para todos os gateways."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: pt_BR translations now load from the plugin and override the wp.org language pack."
+msgstr "Correcao: as traducoes pt_BR agora carregam do plugin e sobrepoem o pacote de idioma do wp.org."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: Portuguese source strings changed to English."
+msgstr "Correcao: textos de origem em portugues alterados para ingles."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: readme-pt_BR.po file."
+msgstr "Novo: arquivo readme-pt_BR.po."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.2.7 - 08/07/2026"
+msgstr "2.2.7 - 08/07/2026"
 
 #. Found in changelog list item.
 #, gp-priority: low
