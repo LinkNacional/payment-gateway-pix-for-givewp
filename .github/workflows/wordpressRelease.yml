@@ -32,7 +32,8 @@ jobs:
           mkdir -p build/${{ env.PLUGIN_NAME }}
           mv ./Admin ./Includes ./languages ./Public composer.json LICENSE *.php *.txt ./build/${{ env.PLUGIN_NAME }}
           cp -r vendor ./build/${{ env.PLUGIN_NAME }}/vendor
-          rm -f ./build/${{ env.PLUGIN_NAME }}/languages/*.po ./build/${{ env.PLUGIN_NAME }}/languages/*.mo
+          # .po/.mo/.json sao insumo de traducao: ficam no Git e saem do pacote; so o .pot vai
+          rm -f ./build/${{ env.PLUGIN_NAME }}/languages/*.po ./build/${{ env.PLUGIN_NAME }}/languages/*.mo ./build/${{ env.PLUGIN_NAME }}/languages/*.json
           find ./build -type f -exec chmod 0644 {} +
           find ./build -type d -exec chmod 0755 {} +
 
