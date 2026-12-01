@@ -3,8 +3,8 @@ Contributors: linknacional
 Donate link: https://www.linknacional.com.br/
 Tags: gateway, payments, givewp, pix, give
 Requires at least: 6.0
-Tested up to: 7.0
-Stable tag: 2.2.7
+Tested up to: 7.1
+Stable tag: 2.2.8
 Requires PHP: 8.2
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -13,11 +13,11 @@ Add Pix Payment Gateway for GiveWP
 
 == Description ==
 
-Streamline your donation process and expand your reach to Brazilian donors by integrating PIX, the instant payment system, into your GiveWP donation forms.
+Streamline your donation process and expand your reach to Brazilian donors by integrating PIX, the instant payment system, into your [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) donation forms.
 
 **Dependencies**
 
-[GiveWP](https://wordpress.org/plugins/give/) is needed for the plugin to work.
+[GiveWP](https://www.linknacional.com.br/wordpress/givewp/) is needed for the plugin to work.
 
 JS Libraries used:
 [QR Code JS by davidshimjs](https://github.com/davidshimjs/qrcodejs)
@@ -26,18 +26,18 @@ JS Libraries used:
 
 For support or questions, visit our website at [Link Nacional](https://www.linknacional.com) or contact us at contato@linknacional.com.
 
-Explore our other WordPress plugins for GiveWP at [Link Nacional — GiveWP Solutions](https://www.linknacional.com.br/wordpress/givewp/).
+Explore our other [WordPress](https://www.linknacional.com.br/wordpress/) plugins for [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) at [Link Nacional — GiveWP Solutions](https://www.linknacional.com.br/wordpress/givewp/).
 
 **Features**
  * Boost Donations: Offer your Brazilian donors their preferred payment method, leading to increased contribution amounts and conversion rates.
  * Skip the Fees: Ditch hefty credit card processing fees and embrace the lower costs of PIX transactions.
  * Instant Gratification: Donations land in your account instantly, improving donor satisfaction and encouraging repeat contributions.
  * Enhanced Security: Leverage the robust PIX infrastructure for safe and secure transactions.
- * Seamless Integration: Works flawlessly with GiveWP, making setup and donation flows a breeze.
+ * Seamless Integration: Works flawlessly with [GiveWP](https://www.linknacional.com.br/wordpress/givewp/), making setup and donation flows a breeze.
 
 == Installation ==
 
-1. Look in the sidebar for the WordPress plugins area;
+1. Look in the sidebar for the [WordPress](https://www.linknacional.com.br/wordpress/) plugins area;
 
 2. In installed plugins look for the 'add new' option in the header;
 
@@ -51,7 +51,7 @@ The Payment Gateway Pix for GiveWP is now activated.
 
 = What is the Pix Payment Gateway for GiveWP? =
 
-* It's a plugin that lets you add PIX as a payment option for your GiveWP donation forms. Donors scan a QR code or enter a payment key, and funds are transferred directly to your account – instantly and securely.
+* It's a plugin that lets you add PIX as a payment option for your [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) donation forms. Donors scan a QR code or enter a payment key, and funds are transferred directly to your account – instantly and securely.
 
 = Why use PIX for GiveWP donations? =
  * Faster donations: No more waiting for credit card processing, donations arrive in real-time.
@@ -60,7 +60,7 @@ The Payment Gateway Pix for GiveWP is now activated.
  * More donations: Offering PIX as an option can increase your overall donation volume.
 
 = How do donors use PIX to donate? =
- 1. Fill out your GiveWP donation form as usual.
+ 1. Fill out your [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) donation form as usual.
  2. Choose the PIX payment option.
  3. A QR code will appear on the screen. Donors can scan it with their mobile banking app.
  4. Alternatively, they can enter the payment key manually.
@@ -73,7 +73,13 @@ The Payment Gateway Pix for GiveWP is now activated.
 3. Pix Template.
 
 == Changelog ==
-= 2.2.6 - 08/07/2026 =
+= 2.2.8 - 27/11/2026 =
+* New: Settings tab with Environment and Enable Logs options for all gateways.
+* Fix: pt_BR translations now load from the plugin and override the wp.org language pack.
+* Fix: Portuguese source strings changed to English.
+* New: readme-pt_BR.po file.
+
+= 2.2.7 - 08/07/2026 =
 * Fix: Corrected donation amount formatting for browsers set to English.
 
 = 2.2.6 - 15/06/2026 =

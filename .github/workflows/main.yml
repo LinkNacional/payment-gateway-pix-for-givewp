@@ -8,7 +8,7 @@ on:
 env:
   PLUGIN_NAME: payment-gateway-pix-for-givewp
   PHP_VERSION: "8.2"
-  DEPLOY_TAG: "2.2.7"
+  DEPLOY_TAG: "2.2.8"
 
 jobs:
   release-build:
@@ -27,12 +27,20 @@ jobs:
         dev: no
         command: install
 
+    # Gera o body da release (metadados + resumo do changelog) — mesmo conteúdo do PR
+    - name: Generate release body
+      run: |
+        mkdir -p dist
+        bash .github/scripts/generate-release-body.sh > dist/release-body.md
+
     - name: Prepare plugin folder
       run: |
         mkdir -p dist
         mkdir -p build/${{ env.PLUGIN_NAME }}
-        mv ./Admin ./Includes ./Public composer.json LICENSE *.php *.txt ./build/${{ env.PLUGIN_NAME }}
+        mv ./Admin ./Includes ./languages ./Public composer.json LICENSE *.php *.txt ./build/${{ env.PLUGIN_NAME }}
         cp -r vendor ./build/${{ env.PLUGIN_NAME }}/vendor
+        # .po/.mo/.json sao insumo de traducao: ficam no Git e saem do pacote; so o .pot vai
+        rm -f ./build/${{ env.PLUGIN_NAME }}/languages/*.po ./build/${{ env.PLUGIN_NAME }}/languages/*.mo ./build/${{ env.PLUGIN_NAME }}/languages/*.json
         find ./build -type f -exec chmod 0644 {} +
         find ./build -type d -exec chmod 0755 {} +
 
@@ -63,6 +71,7 @@ jobs:
       uses: ncipollo/release-action@v1
       with:
         artifacts: "dist/${{ env.PLUGIN_NAME }}.zip"
+        bodyFile: "dist/release-body.md"
         token: ${{ secrets.GITHUB_TOKEN }}
         commit: "main"
         draft: true
