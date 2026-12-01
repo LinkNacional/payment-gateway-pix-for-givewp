@@ -22,8 +22,8 @@ msgid "Payment Gateway Pix For GiveWP"
 msgstr "Doação Pagamento Pix para Give WP"
 
 #. Found in description paragraph.
-msgid "Explore our other WordPress plugins for GiveWP at <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">Link Nacional — GiveWP Solutions</a>."
-msgstr "Conheça nossos outros plugins para GiveWP em <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">Link Nacional — Soluções GiveWP</a>."
+msgid "Explore our other <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> plugins for <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> at <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">Link Nacional — GiveWP Solutions</a>."
+msgstr "Conheça nossos outros plugins <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> para <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> em <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">Link Nacional — Soluções GiveWP</a>."
 
 #. Found in description paragraph.
 msgid "For support or questions, visit our website at <a href=\"https://www.linknacional.com\">Link Nacional</a> or contact us at contato@linknacional.com."
@@ -59,12 +59,12 @@ msgstr "Um código QR aparecerá na tela. Os doadores podem escaneá-lo com o ap
 
 #. Found in faq list item.
 msgid ""
-"Fill out your GiveWP donation form as usual.\n"
+"Fill out your <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> donation form as usual.\n"
 "\n"
 "<ol>\n"
 "<li>Choose the PIX payment option."
 msgstr ""
-"Preencha seu formulário de doação do GiveWP como de costume.\n"
+"Preencha seu formulário de doação do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> como de costume.\n"
 "\n"
 "<ol>\n"
 "<li>Escolha a opção de pagamento PIX."
@@ -86,8 +86,8 @@ msgid "Faster donations: No more waiting for credit card processing, donations a
 msgstr "Doações mais rápidas: Sem mais esperas para o processamento do cartão de crédito, as doações chegam em tempo real."
 
 #. Found in faq list item.
-msgid "It's a plugin that lets you add PIX as a payment option for your GiveWP donation forms. Donors scan a QR code or enter a payment key, and funds are transferred directly to your account – instantly and securely."
-msgstr "É um plugin que permite adicionar o PIX como uma opção de pagamento nos seus formulários de doação do GiveWP. Os doadores escaneiam um código QR ou inserem uma chave de pagamento, e os fundos são transferidos diretamente para a sua conta – instantaneamente e com segurança."
+msgid "It's a plugin that lets you add PIX as a payment option for your <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> donation forms. Donors scan a QR code or enter a payment key, and funds are transferred directly to your account – instantly and securely."
+msgstr "É um plugin que permite adicionar o PIX como uma opção de pagamento nos seus formulários de doação do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>. Os doadores escaneiam um código QR ou inserem uma chave de pagamento, e os fundos são transferidos diretamente para a sua conta – instantaneamente e com segurança."
 
 #. Found in faq header.
 msgid "How do donors use PIX to donate?"
@@ -118,8 +118,8 @@ msgid "In installed plugins look for the 'add new' option in the header;"
 msgstr "Em plugins instalados procure por 'adicionar novo' no topo da página;"
 
 #. Found in installation paragraph.
-msgid "Look in the sidebar for the WordPress plugins area;"
-msgstr "Procure na barra lateral pela área de plugin do WordPress;"
+msgid "Look in the sidebar for the <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> plugins area;"
+msgstr "Procure na barra lateral pela área de plugin do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>;"
 
 #. Found in description paragraph.
 msgid ""
@@ -128,14 +128,14 @@ msgid ""
 " * Skip the Fees: Ditch hefty credit card processing fees and embrace the lower costs of PIX transactions.\n"
 " * Instant Gratification: Donations land in your account instantly, improving donor satisfaction and encouraging repeat contributions.\n"
 " * Enhanced Security: Leverage the robust PIX infrastructure for safe and secure transactions.\n"
-" * Seamless Integration: Works flawlessly with GiveWP, making setup and donation flows a breeze."
+" * Seamless Integration: Works flawlessly with <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, making setup and donation flows a breeze."
 msgstr ""
 "<strong>Recursos</strong>\n"
 "* Aumente as doações: Ofereça aos seus doadores brasileiros o método de pagamento preferido deles, resultando em maiores contribuições e taxas de conversão.\n"
 "* Evite taxas: Elimine as altas taxas de processamento de cartões de crédito e adote os custos mais baixos das transações PIX.\n"
 "* Satisfação instantânea: As doações são creditadas em sua conta instantaneamente, melhorando a satisfação dos doadores e incentivando contribuições repetidas.\n"
 "* Segurança reforçada: Aproveite a infraestrutura robusta do PIX para transações seguras e protegidas.\n"
-"* Integração sem esforço: Funciona perfeitamente com o GiveWP, tornando a configuração e o fluxo de doações muito mais simples."
+"* Integração sem esforço: Funciona perfeitamente com o <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, tornando a configuração e o fluxo de doações muito mais simples."
 
 #. Found in description paragraph.
 msgid ""
@@ -146,16 +146,16 @@ msgstr ""
 "<a href=\"https://github.com/davidshimjs/qrcodejs\">QR Code JS by davidshimjs</a>"
 
 #. Found in description paragraph.
-msgid "<a href=\"https://wordpress.org/plugins/give/\">GiveWP</a> is needed for the plugin to work."
-msgstr "O <a href=\"https://wordpress.org/plugins/give/\">GiveWP</a> é necessário para que o plugin funcione."
+msgid "<a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> is needed for the plugin to work."
+msgstr "O <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> é necessário para que o plugin funcione."
 
 #. Found in description paragraph.
 msgid "<strong>Dependencies</strong>"
 msgstr "<strong>Dependências</strong>"
 
 #. Found in description paragraph.
-msgid "Streamline your donation process and expand your reach to Brazilian donors by integrating PIX, the instant payment system, into your GiveWP donation forms."
-msgstr "Simplifique seu processo de doação e expanda seu alcance para doadores brasileiros ao integrar o PIX, o sistema de pagamento instantâneo, aos seus formulários de doação do GiveWP."
+msgid "Streamline your donation process and expand your reach to Brazilian donors by integrating PIX, the instant payment system, into your <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> donation forms."
+msgstr "Simplifique seu processo de doação e expanda seu alcance para doadores brasileiros ao integrar o PIX, o sistema de pagamento instantâneo, aos seus formulários de doação do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>."
 
 #. Found in changelog list item.
 #, gp-priority: low
